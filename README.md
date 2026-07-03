@@ -1,2 +1,2 @@
 # teste.dev
-Repositório testes para projetosdo  Curso.dev
+Repositório testes para projetos do  Curso.dev
